@@ -1,0 +1,17 @@
+{
+  "name": "palindrome-project",
+  "version": "1.0.0",
+  "description": "Recursion in Javascript",
+  "type": "module",
+  "main": "procedural-palindrome.js",
+  "scripts": {
+    "start": "node procedural-palindrome.js",
+    "test:procedural": "node procedural-palindrome.js",
+    "test:recursive": "node recursive-palindrome.js",
+    "test:recursive-tail": "node recursive-tail-palindrome.js",
+    "test:trampoline": "node trampoline-palindrome.js",
+    "test:main": "node main.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
